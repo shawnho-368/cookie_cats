@@ -2,9 +2,8 @@
 
 ## Project Overview
 
-This project analyzes an A/B test conducted by Tactile Entertainment on their mobile puzzle game, Cookie Cats. The test examined the impact of moving the first in-game gate from **level 30** (control) to **level 40** (test) on player retention.
+This project analyzes an A/B test conducted by Tactile Entertainment on their mobile puzzle game, Cookie Cats. Cookie Cats is a mobile puzzle game where gates (barriers that require players to either wait or make an in-app purchase to continue) are strategically placed at certain levels to drive monetization. The test examined the impact of moving the first in-game gate from **level 30** (control) to **level 40** (test) on player retention. The dataset covers 90,189 players who installed the game during the test period.
 
-The dataset covers 90,189 players who installed the game during the test period.
 
 ## Business Question
 
